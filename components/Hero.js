@@ -30,7 +30,7 @@ export default function Hero() {
                   <circle cx="8.5" cy="8.5" r="1.5"></circle>
                   <path d="M21 15l-5-5L5 21"></path>
                 </svg>
-                <span>Photo goes here — set profile.photo in data/site.js to "/images/profile.jpg"</span>
+                <span>Photo goes here : set profile.photo in data/site.js to "/images/profile.jpg"</span>
               </div>
             )}
           </div>
